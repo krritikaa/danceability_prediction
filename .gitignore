@@ -1,2 +1,6 @@
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# Large dataset and model
+tracks.csv
+random_forest_model.pkl

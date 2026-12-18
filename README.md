@@ -62,12 +62,13 @@ Valence was the most important feature, contributing approximately 30.10% of the
 ```text
 Spotify-Danceability-Prediction/
 ├── app.py                          # Streamlit application
-├── danceability_prediction.ipynb   # EDA, preprocessing, model training and evaluation
+├── eda.ipynb                       # EDA, preprocessing, model training and evaluation
 ├── preprocessor.pkl                # Saved preprocessing pipeline
 ├── random_forest_model.pkl         # Trained Random Forest model
 ├── requirements.txt                # Project dependencies
 ├── README.md
-└── tracks.csv                       # Spotify dataset (if included)
+├── feature_engineering.ipynb       # Feature engineering
+└── tracks.csv                      # Spotify dataset
 ```
 
 ## Getting Started

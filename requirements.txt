@@ -5,3 +5,33 @@ seaborn
 scikit-learn
 streamlit
 joblib
+
+
+sampling
+mean vs median
+imbalance
+standard scaler - bell curved, 
+normalization - 0-1 division of data
+loss function - error calculation, predicted and actual ko difference
+back propagation
+optimizer -> weight and bias update
+f1 score ->precision and recall harmonic mean
+sigmoid function -> 0-1
+linear regression formula -> y=mx+c (x1,x2,x3....xn)
+random forest -> number of trees, max depth
+time series data -> x axis-> time
+data compressed, string lai categorical data -> less data space, data type ghataune
+age grouping -> down sampling, binning/bucketing
+neural function ma activation function ko kaam -> non linear banaune
+tensor flow, keras -> usages k ho 
+tensor flow-> fast, C language, training fast
+numpy -> same as tensor flow
+numeric field null xa vane mean, median le fill garne if that field is important
+correlation -> casazation -> relation matra dinxa, kun variable le affect gareko vanera vandaina
+model retrain -> significant amount of new dataset
+deep learning ma data scale garena vane thulo data le dominate garxa
+feature selection vs feature extraction 
+
+
+
+

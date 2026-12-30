@@ -4,3 +4,4 @@
 # Large dataset and model
 tracks.csv
 random_forest_model.pkl
+__pycache__/
